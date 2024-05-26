@@ -1,14 +1,14 @@
 Welcome to the detectIVe wiki!
 
-Table of content:
+# Table of content:
 
-* Main Menu
-* Settings
+* ### [Main Menu](https://github.com/christianhermann/detectIVe/wiki/Main-Menu)
+* ### Settings
     * Import
     * Packages
-    *  Other
-* Data Import & Export
-* Plots
+    * Other
+* ### Data Import & Export
+* ### Plots
     * Boxplots
     * Ratioplots
     * Single Traces
