@@ -1,4 +1,10 @@
 # Installation
-## Requierements
+## Requirements
 ### Hardware
+About 1GB of free space.
 ### Software
+R 4.2.3 must be installed. [Download from CRAN](https://cran.r-project.org/bin/windows/base/old/4.2.3/R-4.2.3-win.exe)    
+Java 64 bit version must be installed. [Download from Java.com](https://www.java.com/en/download/windows_manual.jsp)
+### Other
+It is recommended to use a local harddrive.   
+The first startup might take some minutes depending on the used computer
