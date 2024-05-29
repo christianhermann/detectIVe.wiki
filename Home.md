@@ -1,5 +1,3 @@
-Welcome to the detectIVe wiki!
-
 # Table of content:
 
 * ### [Installation](Installation)
