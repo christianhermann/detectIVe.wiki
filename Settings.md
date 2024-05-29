@@ -1,4 +1,19 @@
 # Settings
 ## Import
+It is possible to change various settings in order to personalise data import processes.
+1. Current Export:    
+The index markers (_b_ & _c_) are used to extract the median values of the holding potentials. The red lines in _d_ indicate the sections that have been used. There are preset configurations for the most commonly used protocols in our laboratory (_a_).
+2. Split at reverse potential:    
+If the option is selected, the IVs and all parameters dependent on the IV, such as the NSC, will be divided at the specified reverse potential. For instance, all currents for a potential range from -100 V to 0 V and all currents for a potential range from 0 V to +100 V will be divided.
+3. Fit through reverse potential:    
+Should this option be selected, the smoothing function used for NSC generation will be forced to go through the reverse potential. This will result in more visually appealing plots, but may affect the accuracy and truth of the data.
+4. Fit parameters:    
+This option can be used to change the fit parameter [spar](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/smooth.spline) of the smoothing function.
+5. Outlier detection:     
+If set to on, the before (_bef_) values will not be used for outlier calculation.     
+6. Change voltage ramp after import:     
+Enabling this setting ensures that the voltage ramp of imported data will be changed to the ramp date specified in [Other](Editing-Settings#Other)
+![detective settings import](https://github.com/christianhermann/detectIVe/assets/89738195/2d908e44-7e7d-4339-bdcb-44739dd5bc3c)
+
 ## Packages
 ## Other
