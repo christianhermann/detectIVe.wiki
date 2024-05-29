@@ -12,7 +12,7 @@ This option can be used to change the fit parameter [spar](https://www.rdocument
 5. Outlier detection:     
 If set to on, the before (_bef_) values will not be used for outlier calculation.     
 6. Change voltage ramp after import:     
-Enabling this setting ensures that the voltage ramp of imported data will be changed to the ramp date specified in [Other](Editing-Settings#Other)
+Enabling this setting ensures that the voltage ramp of imported data will be changed to the ramp date specified in [Other](Settings#Other)
 ![detective settings import](https://github.com/christianhermann/detectIVe/assets/89738195/2d908e44-7e7d-4339-bdcb-44739dd5bc3c)
 
 ## Packages
