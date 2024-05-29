@@ -17,3 +17,8 @@ Throughout the import process the different imported IVs need to be characterize
 
 ## Workspace
 8. Here the workspace can be changed. The workspace determines the directory where plots will be saved and also where import and export directory selection windows start.
+
+## View
+The view tab can be used to get a quick or longer look at the imported data.
+
+![detective view data](https://github.com/christianhermann/detectIVe/assets/89738195/fe35915d-f0b1-4b65-a1e7-80099daa6a14)
