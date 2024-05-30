@@ -1,3 +1,4 @@
+## General Settings
 ## Boxplots
 ## Ratioplots
 ## Single Traces
