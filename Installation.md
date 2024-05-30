@@ -1,4 +1,3 @@
-# Installation
 ## Requirements
 ### Hardware
 About 1GB of free space.
