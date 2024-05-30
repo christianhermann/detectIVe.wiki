@@ -1,4 +1,3 @@
-# Plots
 ## Boxplots
 ## Ratioplots
 ## Single Traces
