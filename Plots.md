@@ -10,6 +10,24 @@ The modal plot window includes the created plot and 3 buttons to make the plot a
 The interactive plot can be used to analyze plots in more detail, by allowing the user to zoom in oder get extra infos when hovering over specific parts of the plot.
 ![detective modal update Interactive](https://github.com/christianhermann/detectIVe/assets/89738195/0d683862-0986-4d81-980b-cc65e8d5cde6)     
 ## Boxplots
+![detective plots boxplots pvaluesAbsolute](https://github.com/christianhermann/detectIVe/assets/89738195/b5cc7e84-7890-4ec9-a872-b57bcd102b2c)
+* Data      
+    * Select which series to display as box plots (_1_) and how to label them under the X-axis (_2_).       
+    * Choose whether to display the "Before/Bef" boxes (_3_).      
+    * Adding spacer boxes (_4_), which can be removed later by editing the graph, can be useful to obtain boxes of the same size when creating     several plots with different number of series.      
+    * Select whether outliers should be part of the plot or not (_5_&_6_). 
+* Composition
+    * Add or remove the error bars from the boxes (_7_).
+    * Add or remove the jitter/dots from the boxes (_8_).
+    * Add or remove violin plots (_9_).
+    * Add or remove the number of observations (_10_).
+    * Add or remove the p-values of the selected significance test (_11_).
+    * Add or remove the stars corresponding to the p-values of the significance test (_12_).
+    * Add or remove the display of the median +- standard deviation (_13_)
+* Tests
+* Sizes
+* P-Values
+* Other
 ## Ratioplots
 ## Single Traces
 ## Matrix Traces
