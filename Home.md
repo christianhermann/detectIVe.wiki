@@ -9,6 +9,7 @@
 * ### [Data Import & Export](Data-Import-&-Export)
 * ### [Data Analysis](Data-Analysis)
 * ### [Plots](Plots)
+    * [General Settings](Plots#General-Settings)
     * [Boxplots](Plots#Boxplots)
     * [Ratioplots](Plots#Ratioplots)
     * [Single Traces](Plots#Single-Traces)
