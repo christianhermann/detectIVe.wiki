@@ -1,4 +1,3 @@
-# Settings
 ## Import
 It is possible to change various settings in order to customize data import processes.
 1. Current Export:    
