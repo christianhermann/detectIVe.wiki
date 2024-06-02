@@ -23,20 +23,27 @@ The interactive plot can be used to analyze plots in more detail, by allowing th
     * Add or remove the number of observations (_10_).
     * Add or remove the p-values of the selected significance test (_11_).
     * Add or remove the stars corresponding to the p-values of the significance test (_12_).
-    * Add or remove the display of the median +- standard deviation (_13_)
+    * Add or remove the display of the median +- standard deviation (_13_).
 * Tests
-    * Change the statistic test which will be used to test data (_14_)
+    * Change the statistic test which will be used to test data (_14_).
 * Sizes
-    * Change the font size of all text elements in the plot (_15_)
-    * Change the size of the displayed P-Values relative to the other text elements (_16_)
-    * Change the line size (_17_)
-    * Change the jitter point size (_18_)
+    * Change the font size of all text elements in the plot (_15_).
+    * Change the size of the displayed P-Values relative to the other text elements (_16_).
+    * Change the line size (_17_).
+    * Change the jitter point size (_18_).
 * P-Values
-    * Change the placement type (_19_)  either to _Absolute_ (All extra info elements will be at the same height) or to _Relative_ (All extra info elements will be placed above the individual boxes)
-    * Change the distance between the top of the boxes and the observation count (_20_)
-    * Change the distance between the top/bottom of the boxes and the significance stars (_21_&_22_)
-    * Change the distance between the significance stars and the p-values (_23_)
+    * Change the placement type (_19_)  either to _Absolute_ (All extra info elements will be at the same height) or to _Relative_ (All extra info elements will be placed above the individual boxes).
+    * Change the distance between the top of the boxes and the observation count (_20_).
+    * Change the distance between the top/bottom of the boxes and the significance stars (_21_&_22_).
+    * Change the distance between the significance stars and the p-values (_23_).
 * Other
+    * Set the limits of the y-axis (_24_).
+    * Set the angle of the x-axis labels (_25_).
+    * Set the transparency of the jitter points (_26_).
+    * Set the design for the plot. It is recommended to use the theme with the same name as the plot for maximum compability. The analysis themes are giving extra tools such as gridlines (_27_).
+    * Set the label of the Y-Axis. Use one of the prewritten templates or use a custom one (_28_).
+    * Change the used font (_29_).
+    * Use fixed plot dimension (_30_).
 ## Ratioplots
 ## Single Traces
 ## Matrix Traces
