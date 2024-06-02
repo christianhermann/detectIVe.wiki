@@ -46,7 +46,7 @@ The interactive plot can be used to analyze plots in more detail, by allowing th
     * Use fixed plot dimension (_30_).
 ## Ratioplots
 ![detective plots ratioplots preview](https://github.com/christianhermann/detectIVe/assets/89738195/df277e2e-e86d-4c55-90ab-d6b8b908fe6c)
-    * Settings for ratioplots are identical to boxplots
+* Settings for ratioplots are identical to boxplots
 ## Single Traces
 ## Matrix Traces
 ## Median Traces
