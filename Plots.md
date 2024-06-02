@@ -46,9 +46,39 @@ The interactive plot can be used to analyze plots in more detail, by allowing th
     * Use fixed plot dimension (_30_).
 ## Ratioplots
 ![detective plots ratioplots preview](https://github.com/christianhermann/detectIVe/assets/89738195/df277e2e-e86d-4c55-90ab-d6b8b908fe6c)
-* Settings for ratioplots are identical to boxplots
+* Settings for ratioplots are identical to boxplots.
 ## Single Traces
+![detective plots single traces legend in plot](https://github.com/christianhermann/detectIVe/assets/89738195/912e6fc6-6426-4d96-90c4-72c192cefcf9)
+* Data
+    * Select the series (summary sheet) which contains the data to be displayed (_1_).
+    * Select the measurements to be displayed (_2_).
+    * Select the measurement values to be displayed (_3_).
+* Settings
+    * Change the legend labels of the selected measurements (_4_).
+    * Display the plot as whole or splitted at the reverse potential (_5_).
+![detective plots single traces split plot plot](https://github.com/christianhermann/detectIVe/assets/89738195/68f450ed-2cb2-4731-adba-0ad2bb98f9c3)
+    * Seperate the legend from the plot and save it as individual file (_8_).
 ## Matrix Traces
+![detective plots matrix traces](https://github.com/christianhermann/detectIVe/assets/89738195/2bf08be2-abaf-4b3f-a1f5-c5c7143d0cf3)
+* Settings are identical to previous plots
 ## Median Traces
+![detective plots median traces](https://github.com/christianhermann/detectIVe/assets/89738195/cad466c4-d6a2-4638-a495-dd9bd1f21126)
+* Settings
+    * Select the way the displayed deviations are calculated (_1_).
+    * Select the direction the deviation shadow will be displayed (+ for on top of the line; - for underneath the line) (_2_).
+* Other options are identical to previous plots.
+
 ## P-Plot
+![detective plots pplot](https://github.com/christianhermann/detectIVe/assets/89738195/27a7f440-bc0d-4369-b92b-7ebeef3d8566)
+* Settings are identical to previous plots.
 ## Stitched Plots
+### Stitched Plots complete
+![detective plots stitched ](https://github.com/christianhermann/detectIVe/assets/89738195/a85df95a-feeb-4556-99eb-a6767a0601bc)
+* Data
+    * Select the columns which will be displayed (_1_). The arrows indicate the position in the final plot.
+* Settings
+    * Adding spacer plots(_2_), which can be removed later by editing the graph, can be useful to obtain plots of the same size when creating     several plots with different number of series.    
+* All remaining options are identical to previous plots.
+### Stitched Plots splitted
+![detective plots stitched split ](https://github.com/christianhermann/detectIVe/assets/89738195/23e81add-0e2f-4afb-a44d-ea40c13c63b9)
+
