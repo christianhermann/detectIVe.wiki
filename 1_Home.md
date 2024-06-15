@@ -6,7 +6,7 @@
     * [Import](Settings#import)
     * [Packages](Settings#packages)
     * [Other](Settings#other)
-* ### [Data Import & Export](Data-Import-&-Export)
+* ### [Data Import & Export](Data-Import-and-Export)
 * ### [Data Analysis](Data-Analysis)
 * ### [Plots](Plots)
     * [General Settings](Plots#General-Settings)
