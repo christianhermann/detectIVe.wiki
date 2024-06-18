@@ -5,8 +5,6 @@
 
 HEKA EPC10 Patchmaster voltage ramp sweeps need to be exported as _.asc_ files (IV). Each file needs a corresponding entry in a summary _.xlsx_ file, which contains the file name, the cell capacity and the number of the exported sweep.
 Different data sets can be combined in the summary _.xlsx_ files sheets.   
-IMAGE     
-
 
 ## Internal Workflow
 1. The median values of the currents at the [holding potential](Settings#Import) are calculated.
